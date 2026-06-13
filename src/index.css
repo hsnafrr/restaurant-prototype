@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #FFFDF7;
+  color: #1a1a1a;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-olive-600 hover:bg-olive-700 text-white font-semibold py-3 px-6 rounded-xl transition-all duration-300 shadow-soft hover:shadow-soft-lg transform hover:-translate-y-0.5;
+  }
+
+  .btn-accent {
+    @apply bg-accent-500 hover:bg-accent-600 text-white font-semibold py-3 px-6 rounded-xl transition-all duration-300 shadow-soft hover:shadow-soft-lg transform hover:-translate-y-0.5;
+  }
+
+  .btn-outline {
+    @apply border-2 border-olive-600 text-olive-600 hover:bg-olive-600 hover:text-white font-semibold py-3 px-6 rounded-xl transition-all duration-300;
+  }
+}
